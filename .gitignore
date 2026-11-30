@@ -1,0 +1,23 @@
+# Zależności i build
+node_modules/
+dist/
+build/
+coverage/
+
+# Zmienne środowiskowe
+.env
+.env.*
+!.env.example
+
+# Logi
+*.log
+npm-debug.log*
+
+# Edytory i system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker / dane lokalne
+pgdata/
