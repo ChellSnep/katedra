@@ -2,7 +2,9 @@
 
 Projekt na zajęcia z Aplikacji Webowych (ćwiczenia 5–7): REST API (NestJS + PostgreSQL) i UI (React + MUI) uruchamiane w Dockerze.
 
-Pełna koncepcja (domena, user stories, ERD, kontrakt API, makiety, zasady Gita) jest w dokumencie „Katedra – Laboratorium 5, Krok 1”. Wklej jej najważniejsze części tutaj, żeby prowadzący widział je w repozytorium.
+Małe sklepy z grami fabularnymi prowadzą asortyment (podręczniki, kości, miniatury, maty, akcesoria dla Mistrza Gry) w arkuszach i na kartkach. Klienci nie mają prostego sposobu, żeby sprawdzić, co jest dostępne dla ich systemu (D&D 5e, Pathfinder, Zew Cthulhu itd.).
+
+Katalog produktów sklepu RPG z REST API oraz interfejsem webowym: przeglądanie z paginacją i filtrowaniem oraz panel zarządzania asortymentem (CRUD).
 
 ## Uruchomienie
 
@@ -14,12 +16,6 @@ docker compose up --build
 - API: http://localhost:3000/health
 - UI: http://localhost:5173
 
-## Migracje (Lab 6)
-
-```bash
-docker compose exec backend npm run migration:generate -- src/migrations/InitSchema
-docker compose exec backend npm run migration:run
-```
 
 ## Zasady pracy z Gitem
 
