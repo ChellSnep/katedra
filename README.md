@@ -2,8 +2,6 @@
 
 Projekt na zajęcia z Aplikacji Webowych (ćwiczenia 5–7): REST API (NestJS + PostgreSQL) i UI (React + MUI) uruchamiane w Dockerze.
 
-Małe sklepy z grami fabularnymi prowadzą asortyment (podręczniki, kości, miniatury, maty, akcesoria dla Mistrza Gry) w arkuszach i na kartkach. Klienci nie mają prostego sposobu, żeby sprawdzić, co jest dostępne dla ich systemu (D&D 5e, Pathfinder, Zew Cthulhu itd.).
-
 Katalog produktów sklepu RPG z REST API oraz interfejsem webowym: przeglądanie z paginacją i filtrowaniem oraz panel zarządzania asortymentem (CRUD).
 
 ## Uruchomienie
