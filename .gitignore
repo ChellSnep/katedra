@@ -4,7 +4,7 @@ dist/
 build/
 coverage/
 
-# Zmienne środowiskowe
+# Zmienne środowiskowe (zostaje tylko .env.example)
 .env
 .env.*
 !.env.example

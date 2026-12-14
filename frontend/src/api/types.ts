@@ -10,6 +10,7 @@ export interface Product {
   sku: string;
   imageUrl: string | null;
   isActive: boolean;
+  isBestseller: boolean;
   category: Category;
   gameSystem: GameSystem | null;
   createdAt: string;
