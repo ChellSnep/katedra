@@ -1,3 +1,4 @@
+import { join } from 'path';
 import { Module } from '@nestjs/common';
 import { APP_GUARD } from '@nestjs/core';
 import { ConfigModule, ConfigService } from '@nestjs/config';
@@ -22,6 +23,8 @@ import { GameSystemsModule } from './game-systems/game-systems.module';
         database: config.get('POSTGRES_DB'),
         autoLoadEntities: true,
         synchronize: false, // schemat zarządzany migracjami
+        migrations: [join(__dirname, 'migrations', '*{.ts,.js}')],
+        migrationsRun: true, // tabele powstają automatycznie przy starcie (Docker)
       }),
     }),
     ProductsModule,
